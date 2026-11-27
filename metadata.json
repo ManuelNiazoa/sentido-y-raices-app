@@ -1,0 +1,8 @@
+{
+  "name": "Sentido y Raíces: Guía Regional de Apoyo Emocional",
+  "description": "Guía psicoeducativa comunitaria y de apoyo emocional para adultos mayores ante la migración familiar, derivada de investigación científica de la Universidad Yacambú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
